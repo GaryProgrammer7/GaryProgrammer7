@@ -8,7 +8,7 @@
 ---
 <div align="center">
 <h2>About me</h2>
-	<p>I am a senior Fullstack developer from Russia.</p>
+	<p>I am a senior Fullstack developer from Russia. The main focus is on the backend.</p>
 </div>
 
 ---
