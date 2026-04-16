@@ -1,7 +1,7 @@
 <div align="center">
 	<a href="https://git.io/typing-svg"><img src="http://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=FFFFFF&center=true&vCenter=true&width=435&lines=Hello+World!+welcome+to+my+profile" alt="Typing SVG" /></a>
 	<h2>Gary</h2>
-	<h3>Fullstack developer(React, Nodejs, Golang)</h3>
+	<h3>Fullstack developer(Golang, Nodejs, React)</h3>
 
 </div>
 
